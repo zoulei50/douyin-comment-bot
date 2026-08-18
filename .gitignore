@@ -1,0 +1,31 @@
+# ============================================================
+# Git 忽略规则:上传 GitHub 前必读!
+# ⚠️ profiles/ 包含抖音登录 Cookie 和账号凭证,泄露=账号被盗,
+#    绝对不要上传,也不要把 profiles 目录手动发给任何人!
+# ============================================================
+
+# 浏览器登录态与缓存(含账号 Cookie,禁止上传)
+profiles/
+
+# Python 虚拟环境
+.venv/
+
+# Python 字节码缓存
+__pycache__/
+*.pyc
+
+# 运行数据(去重记录,含视频 URL 和时间,属个人隐私)
+data/
+
+# 调试产物与临时文件
+tools/*.log
+tools/*.txt
+tools/*.png
+tools/*.html
+pip-install.log
+*.tmp
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
